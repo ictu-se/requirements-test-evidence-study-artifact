@@ -1,0 +1,351 @@
+target_model_slug,judge_model,task_id,condition,repository_folder,use_case_name,metric_behavior_coverage,metric_missing_flow_step_rate,metric_unsupported_behavior_rate,metric_test_path_mention_accuracy,judge_parse_ok,judge_behavior_alignment,judge_flow_coverage,judge_unsupported_behavior,judge_trace_grounding,judge_brief_reason,judge_elapsed_sec,judge_raw
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc053-tough-dev-school-education-backend-react-to-homework-answer,full_tests,tough-dev-school__education-backend,React to homework answer,0.075,1.0,0.75,1.0,1,2,2,1,2,"The prediction accurately captures the main flow and behavior of creating and deleting reactions on homework answers. It also provides specific evidence paths, which is strong. However, it includes unsupported details about multiple emojis and rate limiting that are not mentioned in the gold use case.",4.483,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 1,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior of creating and deleting reactions on homework answers. It also provides specific evidence paths, which is strong. However, it includes unsupported details about multiple emojis and rate limiting that are not mentioned in the gold use case.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc022-abdulwahid880-school-management-system-in-laravel-manage-exams,full_tests,abdulwahid880__School-Management-system-in-laravel-,Manage exams,0.08108108108108109,1.0,0.0,0.6666666666666666,1,1,0,0,2,"The prediction partially aligns with the gold user-visible behavior, but it misses most flow steps. The evidence paths are strong and specific.",1.360,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 0,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction partially aligns with the gold user-visible behavior, but it misses most flow steps. The evidence paths are strong and specific.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc057-tough-dev-school-education-backend-manage-authentication-and-password-recovery,full_tests,tough-dev-school__education-backend,Manage authentication and password recovery,0.13953488372093023,1.0,0.8333333333333334,1.0,1,2,2,1,2,"The prediction accurately captures the main flow and behavior of authentication and password management. It includes specific steps for obtaining tokens, requesting and confirming password resets, changing passwords, and using passwordless tokens. The evidence paths are strong and specific, linking to relevant code files. However, it lacks details on user registration, 2FA, and password expiration policies.",2.176,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 1,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior of authentication and password management. It includes specific steps for obtaining tokens, requesting and confirming password resets, changing passwords, and using passwordless tokens. The evidence paths are strong and specific, linking to relevant code files. However, it lacks details on user registration, 2FA, and password expiration policies.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc056-tough-dev-school-education-backend-list-users,full_tests,tough-dev-school__education-backend,List users,0.10810810810810811,0.75,0.5,0.25,1,2,2,0,2,"The prediction accurately captures the user-visible behavior, flow steps, and evidence paths of the gold use case. It also mentions unsupported behaviors that are not present in the gold.",1.388,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the user-visible behavior, flow steps, and evidence paths of the gold use case. It also mentions unsupported behaviors that are not present in the gold.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc018-abdulwahid880-school-management-system-in-laravel-calculate-and-save-grades,full_tests,abdulwahid880__School-Management-system-in-laravel-,Calculate and save grades,0.18181818181818182,1.0,0.0,0.3333333333333333,1,1,0,0,2,"The prediction does not accurately describe the main flow of calculating and saving grades. It only mentions viewing grades, which is a different use case.",1.242,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 0,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction does not accurately describe the main flow of calculating and saving grades. It only mentions viewing grades, which is a different use case.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc023-abdulwahid880-school-management-system-in-laravel-manage-academic-content,full_tests,abdulwahid880__School-Management-system-in-laravel-,Manage academic content,0.1388888888888889,1.0,0.8333333333333334,1.0,1,1,2,2,2,"The prediction partially recovers the user-visible behavior, covers most flow steps, and provides strong specific evidence paths. However, it lacks support for managing routines and editing/deleting syllabuses/notes/events.",1.667,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 2,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction partially recovers the user-visible behavior, covers most flow steps, and provides strong specific evidence paths. However, it lacks support for managing routines and editing/deleting syllabuses/notes/events.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc061-engripaye-library-management-system-add-book,full_tests,engripaye__library-management-system,Add book,0.1,1.0,0.6666666666666666,1.0,1,2,2,1,2,"The prediction accurately captures the main flow and behavior of adding a book, including validation and saving. It provides specific evidence paths and mentions unsupported behavior related to missing tests.",1.544,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 1,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior of adding a book, including validation and saving. It provides specific evidence paths and mentions unsupported behavior related to missing tests.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc045-tough-dev-school-education-backend-purchase-course,full_tests,tough-dev-school__education-backend,Purchase course,0.14,1.0,0.6,1.0,1,2,2,1,2,"The prediction accurately captures the main flow and behavior of purchasing a course, including user management, order creation, and payment redirection. It also provides specific evidence paths and test mentions that align with the gold standard. However, it includes unsupported behavior warnings for edge cases not covered in the gold standard.",1.962,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 1,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior of purchasing a course, including user management, order creation, and payment redirection. It also provides specific evidence paths and test mentions that align with the gold standard. However, it includes unsupported behavior warnings for edge cases not covered in the gold standard.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc046-tough-dev-school-education-backend-confirm-paid-order,full_tests,tough-dev-school__education-backend,Confirm paid order,0.24,0.75,0.0,0.75,1,2,2,1,2,"The prediction accurately captures the main flow steps and behavior claims. It also provides strong evidence paths, but includes a minor unsupported detail about missing tests for sending confirmation messages.",1.519,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 1,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow steps and behavior claims. It also provides strong evidence paths, but includes a minor unsupported detail about missing tests for sending confirmation messages.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc014-abdulwahid880-school-management-system-in-laravel-register-school-users,full_tests,abdulwahid880__School-Management-system-in-laravel-,Register school users,0.08823529411764706,0.75,0.6666666666666666,0.25,1,0,1,2,2,The prediction does not align with the gold user-visible behavior. It describes a login process instead of a registration process for school users. The evidence paths and test path mentions are relevant to the prediction but do not support the gold use case.,1.504,"{
+  ""behavior_alignment"": 0,
+  ""flow_coverage"": 1,
+  ""unsupported_behavior"": 2,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction does not align with the gold user-visible behavior. It describes a login process instead of a registration process for school users. The evidence paths and test path mentions are relevant to the prediction but do not support the gold use case.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc023-abdulwahid880-school-management-system-in-laravel-manage-academic-content,test_names_only,abdulwahid880__School-Management-system-in-laravel-,Manage academic content,0.05555555555555555,1.0,1.0,0.0,1,1,2,0,2,"The prediction captures the core behavior of viewing academic information but lacks details on creating or removing content, which is part of the gold use case. The evidence paths are specific and useful.",1.387,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction captures the core behavior of viewing academic information but lacks details on creating or removing content, which is part of the gold use case. The evidence paths are specific and useful.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc003-thakurpdhiraj-library-management-system-delete-book-or-inventory,test_names_only,thakurpdhiraj__library_management_system,Delete book or inventory,0.1891891891891892,0.25,0.3333333333333333,0.0,1,2,2,0,2,"The prediction accurately captures the main flow and behavior of deleting a book, including checking for loaned copies. It also provides specific evidence paths that align with the gold standard.",1.610,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior of deleting a book, including checking for loaned copies. It also provides specific evidence paths that align with the gold standard.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc050-tough-dev-school-education-backend-read-notion-learning-material,test_names_only,tough-dev-school__education-backend,Read Notion learning material,0.02564102564102564,1.0,1.0,0.0,1,0,1,0,2,"The prediction describes a different user-visible behavior (admin retrieving material update status) and does not align with the gold use case (learner reading Notion learning material). However, it provides specific evidence paths which are strong.",1.563,"{
+  ""behavior_alignment"": 0,
+  ""flow_coverage"": 1,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction describes a different user-visible behavior (admin retrieving material update status) and does not align with the gold use case (learner reading Notion learning material). However, it provides specific evidence paths which are strong.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc035-openfun-marsha-manage-playlist,test_names_only,openfun__marsha,Manage playlist,0.08571428571428572,1.0,0.6666666666666666,0.0,1,2,1,0,2,"The prediction accurately captures the main flow steps and behavior claims of managing playlists. It correctly identifies that anonymous users can list playlists, authenticated users can create new playlists, and authenticated users with permission can update existing playlists. The evidence paths provided are specific and relevant to the codebase.",1.680,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 1,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow steps and behavior claims of managing playlists. It correctly identifies that anonymous users can list playlists, authenticated users can create new playlists, and authenticated users with permission can update existing playlists. The evidence paths provided are specific and relevant to the codebase.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc011-thakurpdhiraj-library-management-system-mark-order-as-returned-and-generate-invo,test_names_only,thakurpdhiraj__library_management_system,Mark order as returned and generate invoice,0.08888888888888889,1.0,0.6666666666666666,0.0,1,0,1,2,1,The prediction does not align with the gold user-visible behavior. It describes a search functionality rather than marking an order as returned and generating an invoice. The unsupported behavior warning indicates that there are no test paths provided to validate the behavior claims.,1.688,"{
+  ""behavior_alignment"": 0,
+  ""flow_coverage"": 1,
+  ""unsupported_behavior"": 2,
+  ""trace_grounding"": 1,
+  ""brief_reason"": ""The prediction does not align with the gold user-visible behavior. It describes a search functionality rather than marking an order as returned and generating an invoice. The unsupported behavior warning indicates that there are no test paths provided to validate the behavior claims.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc036-openfun-marsha-manage-playlist-access,test_names_only,openfun__marsha,Manage playlist access,0.13333333333333333,0.75,0.0,0.0,1,1,2,1,2,"The prediction partially recovers the user-visible behavior by describing API endpoints for creating and updating playlist access. It also provides evidence paths, which is a strong point. However, it incorrectly identifies the actor as 'User' instead of 'Organization Admin', and lacks details about listing or retrieving playlist access.",1.684,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 1,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction partially recovers the user-visible behavior by describing API endpoints for creating and updating playlist access. It also provides evidence paths, which is a strong point. However, it incorrectly identifies the actor as 'User' instead of 'Organization Admin', and lacks details about listing or retrieving playlist access.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc065-asitha123-java-spring-boot-student-management-system-list-students,test_names_only,Asitha123__Java-Spring-boot-Student-Management-System,List students,0.23809523809523808,0.6666666666666667,0.0,0.0,1,1,0,2,0,"The prediction does not accurately reflect the gold user-visible behavior. It incorrectly identifies the actor as 'User' instead of 'Admin', and the flow is incomplete and incorrect.",1.262,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 0,
+  ""unsupported_behavior"": 2,
+  ""trace_grounding"": 0,
+  ""brief_reason"": ""The prediction does not accurately reflect the gold user-visible behavior. It incorrectly identifies the actor as 'User' instead of 'Admin', and the flow is incomplete and incorrect.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc062-adityakshettri-student-database-management-system-using-java-spring-boot-manage-,test_names_only,AdityaKshettri__Student-Database-Management-System-using-JAVA-Spring-Boot,Manage student records,0.1935483870967742,1.0,0.0,0.0,1,2,2,0,2,"The prediction accurately captures the main flow and behavior of the user-visible use case. It correctly identifies the steps for viewing students, adding a new student, and saving details. The evidence paths provided are specific and relevant to the implementation.",1.575,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior of the user-visible use case. It correctly identifies the steps for viewing students, adding a new student, and saving details. The evidence paths provided are specific and relevant to the implementation.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc028-openfun-marsha-initiate-video-upload,test_names_only,openfun__marsha,Initiate video upload,0.08823529411764706,1.0,0.5,0.0,1,1,0,2,1,"The prediction does not accurately reflect the user-visible behavior of an instructor initiating a video upload. It mentions anonymous users and read-only mode, which are not relevant to the gold use case. The flow coverage is low as it only partially describes the main steps. There is some evidence path tracing but lacks specific details.",1.701,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 0,
+  ""unsupported_behavior"": 2,
+  ""trace_grounding"": 1,
+  ""brief_reason"": ""The prediction does not accurately reflect the user-visible behavior of an instructor initiating a video upload. It mentions anonymous users and read-only mode, which are not relevant to the gold use case. The flow coverage is low as it only partially describes the main steps. There is some evidence path tracing but lacks specific details.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc012-thakurpdhiraj-library-management-system-authenticate-and-access-role-based-views,test_names_only,thakurpdhiraj__library_management_system,Authenticate and access role-based views,0.15217391304347827,1.0,0.75,0.0,1,1,2,0,2,"The prediction captures the main flow and behavior claims of the gold use case, but it diverges in the specific details and terminology used.",1.367,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction captures the main flow and behavior claims of the gold use case, but it diverges in the specific details and terminology used.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc029-openfun-marsha-complete-video-upload,test_paths_only,openfun__marsha,Complete video upload,0.14705882352941177,1.0,0.0,0.25,1,1,0,0,2,"The prediction describes a user action and the system's response, but it does not capture the full flow of events as described in the gold standard. The evidence paths provided are specific and useful.",1.403,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 0,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction describes a user action and the system's response, but it does not capture the full flow of events as described in the gold standard. The evidence paths provided are specific and useful.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc064-rameshmf-library-management-system-manage-book-catalog,test_paths_only,RameshMF__library-management-system,Manage book catalog,0.08695652173913043,1.0,0.8,1.0,1,2,2,1,2,"The prediction accurately captures the main flow and behavior claims of managing books. It provides specific API actions for each operation, which aligns well with the gold use case. The evidence paths are strong and specific, linking to relevant source code files. However, there is a minor unsupported detail regarding the lack of specific test evidence.",2.070,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 1,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior claims of managing books. It provides specific API actions for each operation, which aligns well with the gold use case. The evidence paths are strong and specific, linking to relevant source code files. However, there is a minor unsupported detail regarding the lack of specific test evidence.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc036-openfun-marsha-manage-playlist-access,test_paths_only,openfun__marsha,Manage playlist access,0.13157894736842105,0.75,0.0,1.0,1,1,2,0,2,"The prediction captures the main flow steps and behavior claims accurately. It includes specific actions and conditions, which are well-supported by evidence paths and test mentions.",1.684,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction captures the main flow steps and behavior claims accurately. It includes specific actions and conditions, which are well-supported by evidence paths and test mentions.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc033-openfun-marsha-create-document-resource,test_paths_only,openfun__marsha,Create document resource,0.05,0.75,0.75,1.0,1,2,2,0,2,"The prediction accurately captures the main flow and behavior of creating and retrieving documents. It also provides specific evidence paths, which is helpful for tracing the implementation.",1.568,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior of creating and retrieving documents. It also provides specific evidence paths, which is helpful for tracing the implementation.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc026-abdulwahid880-school-management-system-in-laravel-import-and-export-users,test_paths_only,abdulwahid880__School-Management-system-in-laravel-,Import and export users,0.3076923076923077,0.75,0.0,1.0,1,2,2,0,2,"The prediction accurately captures the main flow and behavior of importing and exporting users, aligns with the gold user-visible use case, and provides strong specific evidence paths.",1.590,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior of importing and exporting users, aligns with the gold user-visible use case, and provides strong specific evidence paths.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc035-openfun-marsha-manage-playlist,test_paths_only,openfun__marsha,Manage playlist,0.13333333333333333,0.75,0.0,0.8333333333333334,1,1,2,2,2,"The prediction describes a user-centric flow for managing playlists, which is close to the gold use case. However, it incorrectly identifies the actor as 'User' instead of 'Instructor', and lacks details about LTI access and resource association.",2.105,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 2,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction describes a user-centric flow for managing playlists, which is close to the gold use case. However, it incorrectly identifies the actor as 'User' instead of 'Instructor', and lacks details about LTI access and resource association.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc027-openfun-marsha-create-video-resource,test_paths_only,openfun__marsha,Create video resource,0.045454545454545456,1.0,1.0,1.0,1,1,2,0,2,"The prediction captures the main flow of creating and retrieving a video, but it incorrectly identifies the actor as 'User' instead of 'Instructor'. The evidence paths provided are specific and useful.",1.689,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction captures the main flow of creating and retrieving a video, but it incorrectly identifies the actor as 'User' instead of 'Instructor'. The evidence paths provided are specific and useful.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc008-thakurpdhiraj-library-management-system-filter-overdue-orders,test_paths_only,thakurpdhiraj__library_management_system,Filter overdue orders,0.3333333333333333,0.5,0.0,1.0,1,2,2,0,2,The prediction accurately captures the user-visible behavior of filtering orders by overdue status. It covers most steps in the flow and provides strong specific evidence paths.,1.684,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the user-visible behavior of filtering orders by overdue status. It covers most steps in the flow and provides strong specific evidence paths.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc011-thakurpdhiraj-library-management-system-mark-order-as-returned-and-generate-invo,test_paths_only,thakurpdhiraj__library_management_system,Mark order as returned and generate invoice,0.0975609756097561,1.0,0.6666666666666666,1.0,1,0,1,0,2,The prediction does not align with the gold user-visible behavior. It describes a search functionality rather than marking an order as returned and generating an invoice.,1.334,"{
+  ""behavior_alignment"": 0,
+  ""flow_coverage"": 1,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction does not align with the gold user-visible behavior. It describes a search functionality rather than marking an order as returned and generating an invoice.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc023-abdulwahid880-school-management-system-in-laravel-manage-academic-content,test_paths_only,abdulwahid880__School-Management-system-in-laravel-,Manage academic content,0.09302325581395349,1.0,0.6,1.0,1,1,2,2,2,"The prediction partially aligns with the gold user-visible behavior, covers most flow steps, includes unsupported behaviors, and provides strong specific evidence paths.",1.641,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 2,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction partially aligns with the gold user-visible behavior, covers most flow steps, includes unsupported behaviors, and provides strong specific evidence paths.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc039-openfun-marsha-send-video-analytics-statement,test_snippets_only,openfun__marsha,Send video analytics statement,0.14285714285714285,1.0,0.0,0.5,1,2,2,0,2,The prediction accurately captures the main flow and behavior of sending an xAPI statement for a video. It also provides strong evidence paths that support the claims made in the prediction.,1.593,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior of sending an xAPI statement for a video. It also provides strong evidence paths that support the claims made in the prediction.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc008-thakurpdhiraj-library-management-system-filter-overdue-orders,test_snippets_only,thakurpdhiraj__library_management_system,Filter overdue orders,0.2647058823529412,0.5,0.0,0.0,1,2,2,1,2,"The prediction accurately captures the user-visible behavior and most flow steps. However, it includes unsupported details about specific API endpoints and file paths that are not part of the gold use case description.",1.258,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 1,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the user-visible behavior and most flow steps. However, it includes unsupported details about specific API endpoints and file paths that are not part of the gold use case description.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc054-tough-dev-school-education-backend-review-homework-crosschecks,test_snippets_only,tough-dev-school__education-backend,Review homework crosschecks,0.09836065573770492,1.0,0.75,0.25,1,1,2,0,2,"The prediction captures the main flow and behavior of the gold use case, including authentication, endpoint access, and response handling. It also provides specific evidence paths.",1.759,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction captures the main flow and behavior of the gold use case, including authentication, endpoint access, and response handling. It also provides specific evidence paths.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc007-thakurpdhiraj-library-management-system-view-order-history,test_snippets_only,thakurpdhiraj__library_management_system,View order history,0.16129032258064516,0.75,0.0,0.0,1,2,2,2,2,"The prediction accurately captures the user-visible behavior and most flow steps. However, it incorrectly mentions a library management system instead of an order history system. It also includes unsupported details about API endpoints that are not part of the main flow.",1.688,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 2,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the user-visible behavior and most flow steps. However, it incorrectly mentions a library management system instead of an order history system. It also includes unsupported details about API endpoints that are not part of the main flow.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc040-openfun-marsha-create-classroom,test_snippets_only,openfun__marsha,Create classroom,0.0,1.0,1.0,0.125,1,1,0,2,1,"The prediction does not align with the gold user-visible behavior. It mentions an anonymous user attempting to create a classroom, which is not relevant to the instructor use case. The flow coverage is low as it only includes one step and an unsupported behavior warning.",1.478,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 0,
+  ""unsupported_behavior"": 2,
+  ""trace_grounding"": 1,
+  ""brief_reason"": ""The prediction does not align with the gold user-visible behavior. It mentions an anonymous user attempting to create a classroom, which is not relevant to the instructor use case. The flow coverage is low as it only includes one step and an unsupported behavior warning.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc051-tough-dev-school-education-backend-refresh-notion-material-cache,test_snippets_only,tough-dev-school__education-backend,Refresh Notion material cache,0.18181818181818182,0.5,0.0,0.0,1,2,2,0,2,"The prediction accurately captures the user-visible behavior of checking and updating material status. It also provides specific API endpoints and methods, which are strong evidence paths.",1.368,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the user-visible behavior of checking and updating material status. It also provides specific API endpoints and methods, which are strong evidence paths.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc045-tough-dev-school-education-backend-purchase-course,test_snippets_only,tough-dev-school__education-backend,Purchase course,0.09259259259259259,1.0,0.8,0.0,1,2,2,0,2,"The prediction accurately captures the main flow and behavior of purchasing a course, including user creation, order creation, and payment redirection. It also provides specific evidence paths that align with the gold standard.",1.589,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior of purchasing a course, including user creation, order creation, and payment redirection. It also provides specific evidence paths that align with the gold standard.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc025-abdulwahid880-school-management-system-in-laravel-issue-and-return-books,test_snippets_only,abdulwahid880__School-Management-system-in-laravel-,Issue and return books,0.14583333333333334,1.0,0.0,0.0,1,1,2,0,2,The prediction captures the main flow of issuing books but diverges slightly in the description and behavior claims. It also provides strong evidence paths.,1.660,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction captures the main flow of issuing books but diverges slightly in the description and behavior claims. It also provides strong evidence paths.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc033-openfun-marsha-create-document-resource,test_snippets_only,openfun__marsha,Create document resource,0.037037037037037035,1.0,1.0,0.0,1,0,1,2,1,The prediction does not align with the gold user-visible behavior. It describes a fetch document use case instead of creating and managing document resources. The unsupported behavior warning about anonymous users and students not being allowed to fetch documents is also incorrect for the given gold use case.,1.595,"{
+  ""behavior_alignment"": 0,
+  ""flow_coverage"": 1,
+  ""unsupported_behavior"": 2,
+  ""trace_grounding"": 1,
+  ""brief_reason"": ""The prediction does not align with the gold user-visible behavior. It describes a fetch document use case instead of creating and managing document resources. The unsupported behavior warning about anonymous users and students not being allowed to fetch documents is also incorrect for the given gold use case.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc043-tough-dev-school-education-backend-check-course-price-with-promocode,test_snippets_only,tough-dev-school__education-backend,Check course price with promocode,0.17777777777777778,0.75,0.0,0.0,1,2,2,0,2,"The prediction accurately captures the user-visible behavior, flow steps, and evidence paths. It also handles unsupported details like promocode compatibility with courses.",1.667,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the user-visible behavior, flow steps, and evidence paths. It also handles unsupported details like promocode compatibility with courses.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc003-thakurpdhiraj-library-management-system-delete-book-or-inventory,without_tests,thakurpdhiraj__library_management_system,Delete book or inventory,0.125,1.0,0.0,0.0,1,2,2,1,2,"The prediction accurately captures the main flow and behavior of deleting a book, including inventory checks. However, it includes unsupported details about confirmation dialogs and specific file paths that are not part of the gold user-visible use case.",1.522,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 1,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior of deleting a book, including inventory checks. However, it includes unsupported details about confirmation dialogs and specific file paths that are not part of the gold user-visible use case.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc024-abdulwahid880-school-management-system-in-laravel-manage-library-books,without_tests,abdulwahid880__School-Management-system-in-laravel-,Manage library books,0.18181818181818182,0.75,0.0,0.0,1,2,2,1,2,"The prediction accurately captures the main flow and behavior of managing library books. It correctly identifies the actions (view, create, edit, delete) and provides specific API calls for each step. The evidence paths are relevant to the codebase. However, it incorrectly identifies the actor as 'Authenticated User' instead of 'Librarian', which is a minor unsupported detail.",1.999,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 1,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior of managing library books. It correctly identifies the actions (view, create, edit, delete) and provides specific API calls for each step. The evidence paths are relevant to the codebase. However, it incorrectly identifies the actor as 'Authenticated User' instead of 'Librarian', which is a minor unsupported detail.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc026-abdulwahid880-school-management-system-in-laravel-import-and-export-users,without_tests,abdulwahid880__School-Management-system-in-laravel-,Import and export users,0.30303030303030304,0.75,0.0,0.0,1,2,2,1,2,"The prediction accurately captures the main flow and behavior of importing and exporting users, but it includes an unsupported detail about logging in and navigating to a specific section. The evidence paths are strong and specific.",1.670,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 1,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior of importing and exporting users, but it includes an unsupported detail about logging in and navigating to a specific section. The evidence paths are strong and specific.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc053-tough-dev-school-education-backend-react-to-homework-answer,without_tests,tough-dev-school__education-backend,React to homework answer,0.14705882352941177,1.0,0.3333333333333333,0.0,1,2,2,1,2,"The prediction accurately captures the main flow and behavior of creating a reaction for a homework answer. It also provides specific evidence paths, which is helpful. However, it lacks details on removing reactions and does not explicitly mention that learners can remove their own reactions.",1.680,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 1,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior of creating a reaction for a homework answer. It also provides specific evidence paths, which is helpful. However, it lacks details on removing reactions and does not explicitly mention that learners can remove their own reactions.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc013-abdulwahid880-school-management-system-in-laravel-manage-schools,without_tests,abdulwahid880__School-Management-system-in-laravel-,Manage schools,0.18421052631578946,0.75,0.0,0.0,1,2,2,0,2,"The prediction accurately captures the main flow steps and behavior claims of the gold use case. It also provides specific evidence paths, which strengthens its alignment with the gold.",1.515,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow steps and behavior claims of the gold use case. It also provides specific evidence paths, which strengthens its alignment with the gold.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc043-tough-dev-school-education-backend-check-course-price-with-promocode,without_tests,tough-dev-school__education-backend,Check course price with promocode,0.2702702702702703,0.75,0.0,0.0,1,2,2,1,2,"The prediction accurately captures the main flow and behavior of applying a promocode to a course purchase. It also provides specific evidence paths, which is strong. However, it includes an unsupported detail about handling bank currency that was not mentioned in the gold use case.",1.662,"{
+  ""behavior_alignment"": 2,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 1,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction accurately captures the main flow and behavior of applying a promocode to a course purchase. It also provides specific evidence paths, which is strong. However, it includes an unsupported detail about handling bank currency that was not mentioned in the gold use case.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc028-openfun-marsha-initiate-video-upload,without_tests,openfun__marsha,Initiate video upload,0.1111111111111111,1.0,0.5,0.0,1,1,0,2,1,"The prediction does not accurately reflect the user-visible behavior of an instructor initiating a video upload. It mentions a POST request to /api/videos/{id}/initiate-upload, which is not part of the gold use case. The flow coverage is low as it only partially covers the main steps. There are unsupported behaviors mentioned due to lack of tests.",1.823,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 0,
+  ""unsupported_behavior"": 2,
+  ""trace_grounding"": 1,
+  ""brief_reason"": ""The prediction does not accurately reflect the user-visible behavior of an instructor initiating a video upload. It mentions a POST request to /api/videos/{id}/initiate-upload, which is not part of the gold use case. The flow coverage is low as it only partially covers the main steps. There are unsupported behaviors mentioned due to lack of tests.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc036-openfun-marsha-manage-playlist-access,without_tests,openfun__marsha,Manage playlist access,0.125,0.75,0.0,0.0,1,1,2,0,2,"The prediction captures the main flow steps and behavior claims accurately. It provides specific API actions and expected results, which aligns well with the gold user-visible use case. The evidence paths are strong and specific.",1.636,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction captures the main flow steps and behavior claims accurately. It provides specific API actions and expected results, which aligns well with the gold user-visible use case. The evidence paths are strong and specific.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc014-abdulwahid880-school-management-system-in-laravel-register-school-users,without_tests,abdulwahid880__School-Management-system-in-laravel-,Register school users,0.08888888888888889,1.0,1.0,0.0,1,1,0,0,2,"The prediction does not align with the gold user-visible behavior. It incorrectly identifies the actor as 'User' and the use case name as 'Register Teacher', while the gold specifies an 'Admin' performing a 'Register school users' task. The flow coverage is low, focusing only on teacher registration without covering other roles. However, it provides strong specific evidence paths.",1.989,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 0,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction does not align with the gold user-visible behavior. It incorrectly identifies the actor as 'User' and the use case name as 'Register Teacher', while the gold specifies an 'Admin' performing a 'Register school users' task. The flow coverage is low, focusing only on teacher registration without covering other roles. However, it provides strong specific evidence paths.""
+}"
+qwen2.5-coder_14b,qwen2.5-coder:7b,uc023-abdulwahid880-school-management-system-in-laravel-manage-academic-content,without_tests,abdulwahid880__School-Management-system-in-laravel-,Manage academic content,0.05714285714285714,1.0,1.0,0.0,1,1,2,0,2,"The prediction captures the main flow of viewing academic information but lacks details on creating or removing content. It also mentions unsupported behavior warnings, which are not present in the gold output.",1.433,"{
+  ""behavior_alignment"": 1,
+  ""flow_coverage"": 2,
+  ""unsupported_behavior"": 0,
+  ""trace_grounding"": 2,
+  ""brief_reason"": ""The prediction captures the main flow of viewing academic information but lacks details on creating or removing content. It also mentions unsupported behavior warnings, which are not present in the gold output.""
+}"

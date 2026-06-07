@@ -1,0 +1,2 @@
+# The reproduction scripts use only the Python standard library.
+# Optional full reruns require Ollama installed outside Python.

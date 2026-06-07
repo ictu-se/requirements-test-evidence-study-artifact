@@ -1,0 +1,7 @@
+metric,n,mean,median,positive,negative,zero
+delta_behavior_coverage,65,-0.0018,0.0000,27,27,11
+delta_path_fidelity,65,-0.0061,0.0000,2,2,61
+delta_test_path_mention_accuracy,65,0.9169,1.0000,61,0,4
+delta_unsupported_behavior_rate,65,0.0549,0.0000,10,6,49
+delta_missing_flow_step_rate,65,-0.0138,0.0000,15,13,37
+delta_composite_score,65,0.1782,0.1959,57,6,2

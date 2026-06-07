@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+logs/
+reproduced_results/
+manuscript*/
+*.tex
+*.pdf
+*.aux
+*.bbl
+*.blg
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz

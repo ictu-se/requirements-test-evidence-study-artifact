@@ -1,0 +1,6 @@
+model,condition,n,mean_parse_ok,mean_behavior_coverage,mean_path_fidelity,mean_test_path_mention_accuracy,mean_unsupported_behavior_rate,mean_missing_flow_step_rate,mean_composite_score
+qwen2.5-coder:1.5b,full_tests,2,1.0000,0.0767,0.4236,1.0000,0.5000,1.0000,0.3539
+qwen2.5-coder:1.5b,test_names_only,2,1.0000,0.1099,0.3611,0.0000,0.5000,1.0000,0.1497
+qwen2.5-coder:1.5b,test_paths_only,2,1.0000,0.1214,0.3056,0.5833,0.8333,1.0000,0.2248
+qwen2.5-coder:1.5b,test_snippets_only,2,1.0000,0.1079,0.4236,0.0000,0.5000,1.0000,0.1617
+qwen2.5-coder:1.5b,without_tests,2,1.0000,0.1298,0.4792,0.0000,0.6667,1.0000,0.1616
